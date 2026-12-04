@@ -1,0 +1,81 @@
+.ts-favorite-btn {
+    width: 42px;
+    height: 42px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: #25252e;
+    border: 1px solid #383842;
+    border-radius: 50%;
+    color: #ffffff;
+    font-size: 25px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.ts-favorite-btn:hover:not(:disabled) {
+    color: #f472b6;
+    transform: scale(1.08);
+}
+
+.ts-favorite-btn.liked {
+    color: #ec4899;
+    background: rgba(236, 72, 153, 0.12);
+    border-color: #ec4899;
+}
+
+.ts-favorite-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.ts-song-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.song-card .ts-song-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.song-card .ts-song-play-btn {
+    flex: 1;
+    width: auto;
+    min-height: 42px;
+    margin: 0;
+    padding: 10px 12px;
+    background: #7c3aed;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.song-card .ts-song-play-btn:hover {
+    background: #6d28d9;
+}
+
+.song-card .ts-favorite-btn {
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
+    flex-shrink: 0;
+    margin: 0;
+    padding: 0;
+    background: #25252e;
+    border: 1px solid #383842;
+    border-radius: 50%;
+    color: white;
+    font-size: 25px;
+}
+
+.song-card .ts-favorite-btn.liked {
+    color: #ec4899;
+    background: rgba(236, 72, 153, 0.12);
+    border-color: #ec4899;
+}
+

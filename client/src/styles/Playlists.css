@@ -1,0 +1,220 @@
+.ts-playlists-page {
+    max-width: 1400px;
+    margin: auto;
+    padding: 30px 5% 300px;
+    color: white;
+    box-sizing: border-box;
+}
+
+.ts-playlists-banner {
+    padding: 35px;
+    background: linear-gradient(135deg, #5827a8, #19191f);
+    border-radius: 18px;
+    margin-bottom: 25px;
+}
+
+.ts-playlists-banner span {
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.ts-playlists-banner h1 {
+    color: white;
+    font-size: 38px;
+    margin: 12px 0;
+}
+
+.ts-playlists-banner p {
+    color: #d4d4d8;
+}
+
+.ts-playlists-layout {
+    display: grid;
+    grid-template-columns: 280px minmax(0, 1fr);
+    gap: 20px;
+}
+
+.ts-pl-sidebar,
+.ts-pl-content {
+    background: #19191f;
+    border: 1px solid #30303a;
+    border-radius: 14px;
+    padding: 22px;
+    min-width: 0;
+}
+
+.ts-playlists-page h2 {
+    color: white;
+    font-size: 21px;
+}
+
+.ts-playlists-page input,
+.ts-playlists-page select {
+    width: 100%;
+    min-width: 0;
+    padding: 13px;
+    background: #101014;
+    color: white;
+    border: 1px solid #383842;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+.ts-playlists-page button {
+    padding: 12px 15px;
+    border: none;
+    border-radius: 8px;
+    background: #7c3aed;
+    color: white;
+    cursor: pointer;
+}
+
+.ts-playlists-page button:hover:not(:disabled) {
+    background: #6d28d9;
+}
+
+.ts-playlists-page button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.ts-pl-sidebar form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.ts-pl-sidebar .ts-pl-item {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    width: 100%;
+    margin-bottom: 10px;
+    background: #25252e;
+    text-align: left;
+    overflow-wrap: anywhere;
+}
+
+.ts-pl-sidebar .ts-pl-item.active {
+    background: #39205c;
+    border: 1px solid #a78bfa;
+}
+
+.ts-pl-item small,
+.ts-pl-song-info small {
+    color: #a1a1aa;
+}
+
+.ts-pl-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.ts-pl-heading h2 {
+    overflow-wrap: anywhere;
+}
+
+.ts-pl-heading p {
+    color: #a1a1aa;
+}
+
+.ts-pl-add {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.ts-pl-add button {
+    white-space: nowrap;
+}
+
+.ts-pl-song {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    margin-bottom: 10px;
+    background: #25252e;
+    border-radius: 10px;
+}
+
+.ts-pl-song img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 7px;
+}
+
+.ts-pl-song-info {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    overflow-wrap: anywhere;
+}
+
+.ts-playlists-page .ts-pl-delete {
+    background: #3b2025;
+    color: #fca5a5;
+}
+
+.ts-playlists-page .ts-pl-delete:hover {
+    background: #7f1d1d;
+}
+
+.ts-pl-empty {
+    text-align: center;
+    padding: 40px 10px;
+    color: #a1a1aa;
+}
+
+.ts-pl-error,
+.ts-pl-success {
+    padding: 14px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.ts-pl-error {
+    color: #fca5a5;
+    background: #3b2025;
+}
+
+.ts-pl-success {
+    color: #86efac;
+    background: #173322;
+}
+
+@media (max-width: 800px) {
+    .ts-playlists-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .ts-playlists-banner h1 {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 500px) {
+    .ts-pl-heading,
+    .ts-pl-add {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .ts-pl-song {
+        gap: 8px;
+        flex-wrap: wrap;
+    }
+
+    .ts-pl-song img {
+        width: 35px;
+        height: 35px;
+    }
+}
